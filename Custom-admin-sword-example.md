@@ -1,4 +1,4 @@
-public class AdminSword extends CustomItem implements IItemEntityHit{
+# public class AdminSword extends CustomItem implements IItemEntityHit{
 	private static AdminSword inst;
 	public AdminSword() {
 		super(new NamespacedKey(ExNihiloMain.getPlugin(ExNihiloMain.class), "admin_sword"));
